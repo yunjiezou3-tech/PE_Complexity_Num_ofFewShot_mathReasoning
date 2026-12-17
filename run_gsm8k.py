@@ -113,13 +113,12 @@ if __name__ == "__main__":
         # client = OpenAI(
         #     # api_key=os.getenv("DASHSCOPE_API_KEY"),
         #     api_key=os.getenv("OPENAI_API_KEY"),
-        #     # api_key="sk-ee1c78d61be849998926fb869d7d5c31",
         #     base_url="https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
         # )
         client = OpenAI(
             model_name = 'deepseek-chat',
             temperature = 0.0,
-            api_key=os.getenv("sk-1c5cb253896f4bcc9b2691a93e1d3c21"),
+            api_key=os.getenv("DEEPSEEK_API_KEY"),
             openai_api_base="https://api.deepseek.com/v1"
             )
     except Exception as e:
